@@ -14,7 +14,6 @@ function About() {
         </p>
       </section>
 
-      {/* Experience & Education */}
       <section className="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
         {/* Experience */}
         <div className="bg-white shadow-lg rounded-2xl p-6">
@@ -42,7 +41,7 @@ function About() {
         </div>
       </section>
 
-      {/* Contact Section */}
+      {/* Contact */}
       <section className="mt-12 max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-6">
         <h2 className="text-2xl font-bold text-indigo-500 mb-6 text-center">Contact & Profiles</h2>
         <div className="grid md:grid-cols-2 gap-6 text-gray-700">

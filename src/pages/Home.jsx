@@ -30,7 +30,6 @@ export default function Home() {
 
   return (
     <section className="min-h-screen bg-white">
-      {/* Hero Section */}
       <div className="flex flex-col justify-center items-center h-[60vh] text-center px-6">
         <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6">
           Welcome to My Portfolio

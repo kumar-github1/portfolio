@@ -9,8 +9,8 @@ function Projects() {
       description:
         "A feature-rich quiz platform with user authentication, real-time scoring, leaderboards, and analytics.",
       tech: "React, Node.js, Express.js, MySQL",
-      github: "https://github.com/kumar-github1/quiz-app-fullstack",
-      demo: "https://quiz-app-demo.vercel.app", // replace if hosted
+      github: "https://github.com/kumar-github1/Quiz",
+      demo: "https://quiz-app-demo.vercel.app", 
     },
     {
       id: 2,
@@ -18,8 +18,8 @@ function Projects() {
       description:
         "A full-stack MERN application supporting CRUD operations with a responsive UI for efficient task management.",
       tech: "React.js, Node.js, Express.js, MongoDB",
-      github: "https://github.com/kumar-github1/to-do",
-      demo: "https://todo-app-demo.vercel.app", // replace if hosted
+      github: "https://github.com/kumar-github1/vegan-store",
+      demo: "https://todo-app-demo.vercel.app",
     },
     {
       id: 3,
@@ -27,7 +27,7 @@ function Projects() {
       description:
         "Hackathon-winning project to reduce emergency response times using YOLOv5 vision model, RFID sensors, and a real-time control dashboard.",
       tech: "Python, YOLOv5, Tkinter, RFID",
-      github: "https://github.com/kumar-github1/smart-traffic-system", // placeholder
+      github: "https://github.com/kumar-github1/smart-traffic-system", 
       demo: "",
     },
   ];
@@ -43,7 +43,7 @@ function Projects() {
             key={project.id}
             className="bg-white shadow-lg p-6 rounded-xl hover:shadow-2xl transition flex flex-col justify-between"
           >
-            {/* Project Info */}
+            
             <div>
               <h2 className="text-2xl font-semibold mb-3 text-gray-900">
                 {project.title}
@@ -54,7 +54,7 @@ function Projects() {
               </p>
             </div>
 
-            {/* Links */}
+           
             <div className="flex gap-4 mt-6">
               {project.github && (
                 <a
