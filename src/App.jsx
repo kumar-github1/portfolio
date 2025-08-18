@@ -16,7 +16,7 @@ export default function App() {
             <div className="flex justify-between items-center h-20">
               <div className="flex-shrink-0 group">
                 <span className="text-3xl font-black bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 cursor-pointer drop-shadow-sm">
-                  Portfolio
+                  Kumar
                 </span>
               </div>
 
@@ -48,7 +48,7 @@ export default function App() {
 
   <div className="flex items-center space-x-3">
                 <a
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/in/kumar-s-22a43628a"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group p-3 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 text-white shadow-lg hover:shadow-xl hover:shadow-blue-500/25 transform hover:-translate-y-1 transition-all duration-300"
@@ -106,7 +106,7 @@ export default function App() {
              
               <div className="flex justify-center space-x-6">
                 <a
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/in/kumar-s-22a43628a"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group p-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/10 transition-all duration-300 hover:scale-110 hover:shadow-lg"
@@ -140,7 +140,7 @@ export default function App() {
                 <span className="font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
                   Kumar
                 </span>
-                . Crafted with passion & innovation.
+                . Crafted with passion.
               </p>
             </div>
           </div>

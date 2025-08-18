@@ -20,7 +20,7 @@ function About() {
           <h2 className="text-2xl font-bold text-indigo-500 mb-4">Experience</h2>
           <div className="space-y-6">
             <div>
-              <h3 className="text-xl font-semibold">Backend Developer Intern</h3>
+              <h3 className="text-xl font-semibold text">Backend Developer Intern</h3>
               <p className="text-sm text-gray-500">C1X Inc • 2024 - Present</p>
               <ul className="list-disc list-inside text-gray-600 mt-2">
                 <li>Building robust backend systems for AdTech industry</li>
@@ -61,9 +61,9 @@ function About() {
             <SiLeetcode className="text-indigo-500 text-xl" />
             <span>leetcode.com/u/kumars_</span>
           </a>
-          <a href="https://linkedin.com" target="_blank" className="flex items-center space-x-3 hover:text-indigo-600">
+          <a href="https://www.linkedin.com/in/kumar-s-22a43628a" target="_blank" className="flex items-center space-x-3 hover:text-indigo-600">
             <FaLinkedin className="text-indigo-500 text-xl" />
-            <span>linkedin.com</span>
+            <span>linkedin.com/kumar</span>
           </a>
         </div>
       </section>

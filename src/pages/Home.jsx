@@ -5,7 +5,7 @@ export default function Home() {
     {
       name: "Frontend Development",
       description:
-        "Crafting responsive and dynamic UIs with React, Tailwind CSS, and modern frameworks.",
+        "Crafting responsive and dynamic UIs with React, Tailwind CSS",
       icon: <FaReact className="text-blue-500 text-4xl" />,
     },
     {

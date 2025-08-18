@@ -14,12 +14,12 @@ function Projects() {
     },
     {
       id: 2,
-      title: "To-Do List Web Application",
+      title: "E-Commerce Platform",
       description:
         "A full-stack MERN application supporting CRUD operations with a responsive UI for efficient task management.",
       tech: "React.js, Node.js, Express.js, MongoDB",
       github: "https://github.com/kumar-github1/vegan-store",
-      demo: "https://todo-app-demo.vercel.app",
+      demo: "https://kumar-github1.github.io/vegan-store",
     },
     {
       id: 3,
@@ -27,7 +27,7 @@ function Projects() {
       description:
         "Hackathon-winning project to reduce emergency response times using YOLOv5 vision model, RFID sensors, and a real-time control dashboard.",
       tech: "Python, YOLOv5, Tkinter, RFID",
-      github: "https://github.com/kumar-github1/smart-traffic-system", 
+      github: "https://github.com/kumar-github1/Smart_Traffic_Management", 
       demo: "",
     },
   ];
