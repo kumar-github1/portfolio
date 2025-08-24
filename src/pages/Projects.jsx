@@ -1,36 +1,16 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub, faChrome } from "@fortawesome/free-brands-svg-icons";
+import { useEffect, useState } from "react";
 
 function Projects() {
-  const projects = [
-    {
-      id: 1,
-      title: "Full-Stack Quiz Application",
-      description:
-        "A feature-rich quiz platform with user authentication, real-time scoring, leaderboards, and analytics.",
-      tech: "React, Node.js, Express.js, MySQL",
-      github: "https://github.com/kumar-github1/quiz-app-fullstack",
-      demo: "https://quiz-app-demo.vercel.app", // replace if hosted
-    },
-    {
-      id: 2,
-      title: "To-Do List Web Application",
-      description:
-        "A full-stack MERN application supporting CRUD operations with a responsive UI for efficient task management.",
-      tech: "React.js, Node.js, Express.js, MongoDB",
-      github: "https://github.com/kumar-github1/to-do",
-      demo: "https://todo-app-demo.vercel.app", // replace if hosted
-    },
-    {
-      id: 3,
-      title: "Smart Traffic Management System",
-      description:
-        "Hackathon-winning project to reduce emergency response times using YOLOv5 vision model, RFID sensors, and a real-time control dashboard.",
-      tech: "Python, YOLOv5, Tkinter, RFID",
-      github: "https://github.com/kumar-github1/smart-traffic-system", // placeholder
-      demo: "",
-    },
-  ];
+  const [projects, setProjects] = useState([]);
+
+  useEffect(() => {
+    fetch("http://localhost:5000/api/projects")
+      .then(res => res.json())
+      .then(res => setProjects(res))
+      .catch(err => console.log(err));
+  }, [])
 
   return (
     <section className="py-16 bg-gray-50" id="projects">

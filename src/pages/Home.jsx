@@ -1,32 +1,24 @@
+import { useEffect } from "react";
+import { useState } from "react";
 import { FaReact, FaNodeJs, FaDatabase, FaGitAlt } from "react-icons/fa";
 
+const iconMap = {
+  "FaReact": <FaReact className="text-blue-500 text-4xl" />,
+  "FaNodeJs": <FaNodeJs className="text-green-600 text-4xl" />,
+  "FaDatabase": <FaDatabase className="text-purple-600 text-4xl" />,
+  "FaGitAlt": <FaGitAlt className="text-orange-500 text-4xl" />,
+};
+
 export default function Home() {
-  const skills = [
-    {
-      name: "Frontend Development",
-      description:
-        "Crafting responsive and dynamic UIs with React, Tailwind CSS, and modern frameworks.",
-      icon: <FaReact className="text-blue-500 text-4xl" />,
-    },
-    {
-      name: "Backend Development",
-      description:
-        "Designing scalable REST APIs with Node.js, Express, and handling server-side logic.",
-      icon: <FaNodeJs className="text-green-600 text-4xl" />,
-    },
-    {
-      name: "Database Management",
-      description:
-        "Experienced with relational (MySQL, PostgreSQL) and NoSQL (MongoDB) databases.",
-      icon: <FaDatabase className="text-purple-600 text-4xl" />,
-    },
-    {
-      name: "Version Control",
-      description:
-        "Proficient with Git and GitHub for collaboration, branching, and project management.",
-      icon: <FaGitAlt className="text-orange-500 text-4xl" />,
-    },
-  ];
+
+  const [skills, setSkills] = useState([])
+
+  useEffect(() => {
+    fetch("http://localhost:5000/api/skills")
+      .then(res => res.json())
+      .then(res => setSkills(res))
+      .catch(err => console.log(err));
+  }, [])
 
   return (
     <section className="min-h-screen bg-white">
@@ -46,18 +38,21 @@ export default function Home() {
       <div className="py-16 bg-gray-50 border-t border-gray-200">
         <h2 className="text-3xl font-bold text-center mb-12 text-gray-900">💡 Skills</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto px-6">
-          {skills.map((skill, idx) => (
+          {skills.length > 0 ? skills.map((skill, idx) => (
             <div
               key={idx}
               className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transform hover:-translate-y-1 transition duration-300"
             >
-              <div className="flex justify-center mb-4">{skill.icon}</div>
+              <div className="flex justify-center mb-4">{iconMap[skill.icon]}</div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2 text-center">
                 {skill.name}
               </h3>
               <p className="text-gray-600 text-sm text-center">{skill.description}</p>
             </div>
-          ))}
+          ))
+            :
+            <p className="text-center text-gray-500">Loading skills...</p>
+          }
         </div>
       </div>
     </section>
