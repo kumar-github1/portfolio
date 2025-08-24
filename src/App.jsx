@@ -10,18 +10,16 @@ export default function App() {
   return (
     <Router>
       <div className="flex flex-col min-h-screen bg-gradient-to-br from-slate-50 via-blue-50/30 to-indigo-100/40">
-        {/* Header */}
+    
         <header className="sticky top-0 z-50 backdrop-blur-xl bg-white/80 border-b border-white/20 shadow-lg shadow-black/5">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex justify-between items-center h-20">
-              {/* Logo */}
               <div className="flex-shrink-0 group">
                 <span className="text-3xl font-black bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 cursor-pointer drop-shadow-sm">
-                  Portfolio
+                  Kumar
                 </span>
               </div>
 
-              {/* Navigation */}
               <nav className="hidden md:flex items-center space-x-1">
                 {[
                   { name: "Home", path: "/" },
@@ -39,7 +37,7 @@ export default function App() {
                     }
                   >
                     {link.name}
-                    {/* Enhanced underline animation for non-active states */}
+                  
                     <span
                       className={`absolute left-1/2 bottom-1 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 transform -translate-x-1/2 ${({ isActive }) => isActive ? "w-0" : "w-0 group-hover:w-3/4"
                         }`}
@@ -48,10 +46,9 @@ export default function App() {
                 ))}
               </nav>
 
-              {/* Social Links */}
-              <div className="flex items-center space-x-3">
+  <div className="flex items-center space-x-3">
                 <a
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/in/kumar-s-22a43628a"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group p-3 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 text-white shadow-lg hover:shadow-xl hover:shadow-blue-500/25 transform hover:-translate-y-1 transition-all duration-300"
@@ -77,9 +74,9 @@ export default function App() {
           </div>
         </header>
 
-        {/* Main Content */}
+        
         <main className="flex-grow relative">
-          {/* Background decorative elements */}
+   
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-400/10 rounded-full blur-3xl"></div>
             <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl"></div>
@@ -96,9 +93,8 @@ export default function App() {
           </div>
         </main>
 
-        {/* Footer */}
         <footer className="relative bg-gradient-to-r from-gray-900  text-white overflow-hidden">
-          {/* Background pattern */}
+         
           <div className="absolute inset-0">
             <div className="absolute inset-0 bg-black/40"></div>
             <div className="absolute top-0 left-1/4 w-96 h-96  rounded-full blur-3xl"></div>
@@ -107,10 +103,10 @@ export default function App() {
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div className="text-center space-y-6">
-              {/* Social Links */}
+             
               <div className="flex justify-center space-x-6">
                 <a
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/in/kumar-s-22a43628a"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group p-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/10 transition-all duration-300 hover:scale-110 hover:shadow-lg"
@@ -133,18 +129,18 @@ export default function App() {
                 </a>
               </div>
 
-              {/* Divider */}
+              
               <div className="flex justify-center">
                 <div className="w-24 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent"></div>
               </div>
 
-              {/* Copyright */}
+             
               <p className="text-white/90 text-base font-medium">
                 © {new Date().getFullYear()}{" "}
                 <span className="font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
                   Kumar
                 </span>
-                . Crafted with passion & innovation.
+                . Crafted with passion.
               </p>
             </div>
           </div>

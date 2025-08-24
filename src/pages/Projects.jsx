@@ -23,7 +23,7 @@ function Projects() {
             key={project.id}
             className="bg-white shadow-lg p-6 rounded-xl hover:shadow-2xl transition flex flex-col justify-between"
           >
-            {/* Project Info */}
+
             <div>
               <h2 className="text-2xl font-semibold mb-3 text-gray-900">
                 {project.title}
@@ -34,7 +34,7 @@ function Projects() {
               </p>
             </div>
 
-            {/* Links */}
+
             <div className="flex gap-4 mt-6">
               {project.github && (
                 <a
